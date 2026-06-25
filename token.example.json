@@ -1,0 +1,7 @@
+{
+  "access_token": "PASTE_ACCESS_TOKEN_DI_SINI",
+  "refresh_token": "PASTE_REFRESH_TOKEN_DI_SINI",
+  "access_expired_at": "",
+  "refresh_expired_at": "",
+  "user_agent": "Mozilla/5.0"
+}

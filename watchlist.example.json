@@ -1,0 +1,8 @@
+{
+  "positions": [
+    { "stock_code": "BTPS", "entry_price": 0, "entry_date": "2026-06-22", "lot": 0, "notes": "isi entry_price & lot sesuai transaksi nyata" },
+    { "stock_code": "MPMX", "entry_price": 0, "entry_date": "2026-06-22", "lot": 0, "notes": "isi entry_price & lot sesuai transaksi nyata" },
+    { "stock_code": "BBTN", "entry_price": 0, "entry_date": "2026-06-22", "lot": 0, "notes": "isi entry_price & lot sesuai transaksi nyata" },
+    { "stock_code": "EXCL", "entry_price": 0, "entry_date": "2026-06-22", "lot": 0, "notes": "isi entry_price & lot sesuai transaksi nyata" }
+  ]
+}

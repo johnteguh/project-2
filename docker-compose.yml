@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: stockbit_rt_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: stockbit_rt
+    ports:
+      - "5432:5432"
+    volumes:
+      - stockbit_rt_pg:/var/lib/postgresql/data
+volumes:
+  stockbit_rt_pg:
